@@ -1,0 +1,5 @@
+﻿condition,n,single,accept
+repo,600,95.7,99.0
+domain,475,96.6,97.9
+random10,600,98.2,98.2
+crowded10,600,81.0,96.7

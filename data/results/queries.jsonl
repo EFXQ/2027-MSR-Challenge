@@ -1,0 +1,197 @@
+{"content_hash": "a8d42e893649212faaed344f02f7e42496648df1", "query": "How should I write unit tests for my Spring Boot service and controller layers?"}
+{"content_hash": "32cc121c952d8710e946781528c547203b2bf8e7", "query": "Can you check if this Stack Overflow answer about Python decorators was written by ChatGPT?"}
+{"content_hash": "8c4dcc64286f2d1f102d9ad47b3e5f3b0feb1fce", "query": "Fingerprinting is slowing down our payload processing, so pick a faster hash algorithm and show me the before/after timing."}
+{"content_hash": "c4665df7b8b7c2223d9e1981f9555a022873c782", "query": "Prioritize berth windows and tug assignments for our sealift vessels; two tugs are down and fog is closing the channel."}
+{"content_hash": "a22f0e7a1fe2edc31849141402039486279fb45c", "query": "Run the checkout flow in the browser and capture screenshots proving each acceptance criterion passes."}
+{"content_hash": "90aca368f383fe2735da4c90b3fc0c1cdf0c3c55", "query": "How do I call H3K27ac HiChIP loops without false positives from coverage bias?"}
+{"content_hash": "0f0933d66f6b9cbf729cd8a3e5cfff7cb34bff7f", "query": "I need to start work on issue 42, create a branch and open a PR when done."}
+{"content_hash": "58db38295e989a187bfbe415ca91383e1d209512", "query": "I have a plan with independent tasks and want a review after each one before moving on."}
+{"content_hash": "fb7b9510b8e1e625892edc7737cbe1bf0a126bc7", "query": "How do I load a directory of sharded .npy files in parallel across GPUs with Legate instead of concatenating them sequentially?"}
+{"content_hash": "8d7bf0c835f2b24c053fbeef1a384cdb795040dd", "query": "Please onboard me and configure this repo for Codex, keeping everything repo-scoped."}
+{"content_hash": "a53402d3469ac6e2231fee25193b38a6a8f78783", "query": "Run a full technical and on-page SEO audit for my moving company site and flag every issue with data."}
+{"content_hash": "a97f38d2b30330ffefdebd01e35793e828ad13be", "query": "I'm new here—walk me through our AI workflow setup, all three parts, then ask about my first task."}
+{"content_hash": "6c49ada006bb0235924056064687308e7c6eb51f", "query": "Can you fact-check this blog post about Claude Code slash commands against the official docs?"}
+{"content_hash": "5a99b503dd5aeb53588d9d9fdce36c412b3c4be8", "query": "I'm starting a new session and there's a workflow-state.json here—pick up where we left off."}
+{"content_hash": "1f884ad964998925be9c2e4cb18e5172cf0ba97d", "query": "Add a sticky non-production banner to the top of my Phoenix app's layouts so it's obvious when I'm not on prod."}
+{"content_hash": "613dc0633aae4e68bfa21e8ef2e5531527847f9f", "query": "Can you help me refactor my Java REST controllers to remove duplicated validation and simplify the code?"}
+{"content_hash": "d2f5cb8e093c8fe7089b3064bfb128842012dd2a", "query": "Show me available buses from Zhuhai to South Campus tomorrow, then give me the WeChat order link for the 4pm one."}
+{"content_hash": "b4c834762a432842fa923c1610b82a3e60d0ea1e", "query": "Turn my screen recording at /Users/me/Desktop/demo.mov into a 90-second product demo with a 10-second hook and lo-fi music."}
+{"content_hash": "76915498e2565d569e5c2b617874c826d7069d57", "query": "How do I bind jump and movement actions to my character in C++ using the new input system?"}
+{"content_hash": "efdfba7eeb80ce52312b146dcfb31edd277dbb01", "query": "How should I structure my Express route handlers so business logic stays testable and async errors are handled cleanly?"}
+{"content_hash": "f15a0a9020bc9ecc58a1f3c35b00175829199f68", "query": "Test the Stripe users endpoint with my bearer token and show me the response."}
+{"content_hash": "0091b2a1b061b31d8a7adeb5a4fa207b4aabae14", "query": "Set up our GitHub Actions CI/CD so backend and frontend tests run in parallel, then deploy and verify health."}
+{"content_hash": "c25e2732201239f28525ffe1ca258f7e01eaa18f", "query": "I want to move ripgrep off brew and manage it declaratively in the flake, including on picard."}
+{"content_hash": "17f36d7a5888a217e95d0c3238b4cdb1bf5112a4", "query": "Create a lightweight subagent that quickly looks up error messages in our codebase and explains them."}
+{"content_hash": "7adde7d4fe678f21c5f5896fe1991e5469becb51", "query": "Clean up my component styles: swap any hex codes and default Tailwind colors for our project variables."}
+{"content_hash": "35a5fe1ebc2fdb8b02bc290e5396aeb784edb655", "query": "Can you review my diff for duplicated if/else branches and callers repeating the same reshape before calling?"}
+{"content_hash": "4d991b2082ee8ea61c1d78eb924d1d88739daa29", "query": "Turn the approved PRD and design into local issues, breaking work into vertical slices with acceptance criteria."}
+{"content_hash": "a20475b12749001c2e26028767e867040498e061", "query": "Can you look through my pi history and find the session where we edited the auth module?"}
+{"content_hash": "743707b4acec4a41d13782c9d44aa2d25acf34da", "query": "How do I join this network and start contributing as a designer?"}
+{"content_hash": "d107e30f167f5352c6043c5037f246e204c36f83", "query": "I need help setting up a new workflow for my project, can you walk me through the steps?"}
+{"content_hash": "0b371ab16917546f359ec0f6fd647cfbfd2011cb", "query": "Verify the fee and rounding math for our NPR-to-KRW transfer code before we ship it."}
+{"content_hash": "97f98879581d37ab3078a810bc998cab54b02d37", "query": "Deploy a long-running Node.js handler next to my Postgres branch and give me its public URL."}
+{"content_hash": "57afb784f612c72f133589ee1faf9fc6ae13c38e", "query": "I've staged my changes, can you write a conventional commit message for them?"}
+{"content_hash": "aca7f84c1325185c056ba9b1bfffc48c99e09625", "query": "I need to set up a CI/CD pipeline with a canary rollout and health checks for my Node app."}
+{"content_hash": "62ee53cd116cad16bd6e8d781c9b6b9544f1903f", "query": "I keep adding switch cases for every new entity type across rendering and update files. How do I centralize this?"}
+{"content_hash": "836bb88fc1b4a7fdd0d612e465e8cf201fdf9ec5", "query": "Do a full pulse check on all my interns, see how everyone's doing, and give me a consolidated report."}
+{"content_hash": "d0b020b9d89e439b8f22393cc5ec0c88f8d4a5c6", "query": "Push my current branch to the cluster and submit the upload script with sbatch, then tell me the job ID."}
+{"content_hash": "63d09d0d7ef4a82b401cf991ba2d4219758d375a", "query": "Grab the readable text from this article URL and show me the latest five entries from its RSS feed."}
+{"content_hash": "ac4bfd8ab550ac4db710ea877f508c4f71b232d6", "query": "Our CI build keeps failing at the signing step and I've already tried three fixes that didn't work."}
+{"content_hash": "1b491fc917ebfdaac2ae0f9f3b2586d2256e2dd0", "query": "Please review my C code for header guards, naming conventions, and proper error handling, then suggest fixes."}
+{"content_hash": "986d1bc4d88d8e865f0638e560b638ca948496f0", "query": "Draft a short LinkedIn post announcing our new API release, plus a quick demo script for the video."}
+{"content_hash": "d313e15c28efc3de7b405f4a9312c3d622dedacf", "query": "Run the hello script and show me what it prints."}
+{"content_hash": "34063023ba3ac28e3a6ce405c73a6e594eb92060", "query": "Help me bootstrap a new Docyrus React app with sign-in, routing, query providers, and the devtools panel wired up."}
+{"content_hash": "557879506daf05752151dd532e71237cc2669778", "query": "I need to pull the title, author, date, and main text out of these article PDFs, skipping headers and sidebars."}
+{"content_hash": "a9d6963988e8d29a6ff7a2b71b58127aeea2ad74", "query": "Manager and Engineer both have identical name() methods. Can you move that up to Employee?"}
+{"content_hash": "d6a39fc243edbce302831aed5f56568d14184e46", "query": "Help me design a lesson where students and AI learn from each other through iteration."}
+{"content_hash": "25447b5b5eff72b008b880e890f1dfdc405b35c1", "query": "I'm launching a new wireless earbuds product in March with a $10k budget—can you build me a full launch plan?"}
+{"content_hash": "11cd1348b24da862cd0e287e7cc7c4343f047fcb", "query": "Generate 20 Facebook ad headlines and primary text variations for my new coffee subscription, split into core angles and wildcards."}
+{"content_hash": "b8244b6955e12057f11d8460d394d9255d1907ce", "query": "How do I set up a Node.js CI workflow with matrix testing and npm caching on push and pull requests?"}
+{"content_hash": "1427f045a156b9de68d8cc89fce915b284e850c2", "query": "Help me co-author a design doc for our new API, guiding me through context, structure, and reader testing."}
+{"content_hash": "df5b3a0d35f30e3f8754633e6ea6ad5b4d0c4a7e", "query": "Run a threat assessment for our sales pipeline and client onboarding, with scoring, approval gates, and rollback if risks spike."}
+{"content_hash": "1828660980c4fdc7455b75b83c6a4fcecee63728", "query": "I want to start keeping a short daily journal that tags my entries automatically and can sync to the cloud."}
+{"content_hash": "6b5deb13d0d19851768612c03d7547db54ea1f8d", "query": "Map the EJLive project structure and identify which legacy vendor profile files are active versus reference-only before I change anything."}
+{"content_hash": "17429626eaf2810a06612d341a3acf0a1c027d3d", "query": "Map our debt maturities by year and stress-test whether we can handle a 12-month market closure."}
+{"content_hash": "e39d22686300fe628d4526c5d137f72b8200b553", "query": "Keep checking my deploy status every 10 minutes until it finishes, and stop after 20 tries."}
+{"content_hash": "2dd8ea14125d84b756deaefbfed94d092c77178a", "query": "Check this USDT to USDC swap of 250 on chain 1952 with 90 bps slippage against our policy before executing."}
+{"content_hash": "ba803290bfd12eb5a4d4a729e44826fa1bdf432e", "query": "Build me a premium multi-page agency site with a proper design system, GSAP animations, and deploy it to Vercel."}
+{"content_hash": "3e4a14b582e40b854457b917f375ce83f004d3d0", "query": "How should I structure navigation for an iPad app with deep hierarchical content that also works on iPhone?"}
+{"content_hash": "d35d585d50c8b553f62261606efee1e6d9525834", "query": "Publish the latest version of my package to npm and handle the token setup if auth fails."}
+{"content_hash": "3c327f1631439bd115b7551e400dd0d7174b2816", "query": "Please review PR #482 for correctness and security, and run the reviewers in parallel."}
+{"content_hash": "1811785683c58e67e9cdff7ce9e081d4a4e29a68", "query": "Merge my three LC-MS feature CSV tables into one aligned matrix using RT and m/z tolerances of 10 and 0.1."}
+{"content_hash": "369d5ba1d228f580e71e1d918e69bfe3f9480a8f", "query": "Audit the changes on my feature branch before I merge it into main."}
+{"content_hash": "1580f84375d486d9d4959b3303b04e15ca649c64", "query": "Audit this project against our infrastructure standards and tell me what's out of compliance — don't change anything."}
+{"content_hash": "540fc495be4349cf29f4f125827240a88c60a01d", "query": "Fix the vulnerable dependencies in our payments microservice and regenerate the lockfile with uv."}
+{"content_hash": "9046947225f2727aaa9f89b8b6dd4eb3ea67d97c", "query": "Can you pull Toyota's daily stock prices for all of 2024 and show me the financial summary?"}
+{"content_hash": "9f7dde60b05eeb10d73c037a97aa8bc1edf8bea5", "query": "I need a full audit of our Google, Meta, LinkedIn, TikTok, and Microsoft ad accounts with a prioritized action plan."}
+{"content_hash": "e12dcf392c79a10d8dcc012cc1cf450d3f5e1422", "query": "Find the noisiest services in the last hour so I can set up exclusion filters to cut costs."}
+{"content_hash": "d2f59f6ed3397249402253a0c7e284c8090da7a8", "query": "I'm drafting a workflow that helps engineers audit API schemas for risky nullability. How do I prove it actually works before sharing it with my team?"}
+{"content_hash": "1953e4a2b8f3fdc512b7fdd843ae7961cac520bd", "query": "Help me build detection logic for mobile lockscreen bypass attempts on our Android and iOS fleet."}
+{"content_hash": "33d6b5d9ee82cfa57c97455d1591c531784f8a24", "query": "Our Spring Boot test suite is slow and flaky; help me restructure it with slices and Testcontainers for faster CI."}
+{"content_hash": "1ad0d26d729ac35b55e45a9b29beeb04ce877e98", "query": "I have a vague idea for a SaaS dashboard; help me turn it into a detailed design brief with variants."}
+{"content_hash": "7d7daecc0f9842f8ab0f11915ee9d8b95bc27062", "query": "Add CMU Account login to our new department portal, including the callback and JWT cookie issuance."}
+{"content_hash": "7a372ac52004a9fc5ddc81ea379b28bab10463f7", "query": "How can I verify a received message wasn't tampered with by comparing its content UUID to the original?"}
+{"content_hash": "1ebf3b6bb8deeff22e20bb8fb9b93f096572d662", "query": "Can you kick off the MAUI unit tests on Helix and let me know when the Windows and macOS runs finish?"}
+{"content_hash": "0684f5baa7653848c3bc3b138bfe934d64855839", "query": "Search for the occupational exposure limit for benzene under GBZ 2.1-2019 and return the matching clause."}
+{"content_hash": "007712a531d4077da9da881b341ebf2b4ab4ac2d", "query": "Save this project decision to my knowledge base and sync it across my memory stores."}
+{"content_hash": "b85581cb6c79622dcc371d551ec1d26558238027", "query": "Can you review my Python function signature and make the ambiguous parameters keyword-only?"}
+{"content_hash": "c90088497b2ae98fd103a4af63ce67d265fca3d0", "query": "Design a clean dashboard for my SaaS analytics app and suggest a matching color palette and typography."}
+{"content_hash": "7dc71949b8fa1248013f07dcb6ab884abac116f2", "query": "Why does my Adobe integration keep failing, and what common mistakes should I fix?"}
+{"content_hash": "af688c97be8e29fc936ad364b89331d3000dab59", "query": "Can you walk me through creating a production-ready SVG icon generator and validate the output?"}
+{"content_hash": "8a212fe77719bb7ce1656ae335dc0d5c4f2ba3cb", "query": "I need to write API docs for our new payments endpoints, including auth, errors, and code samples."}
+{"content_hash": "0cc84192c894e4186ed247b041e677558f0a45a9", "query": "Compare PostgreSQL vs MySQL vs SQLite for a small production app"}
+{"content_hash": "d81ad12acf76250eeb4518a91cb5b1c4ccc945e7", "query": "Draft our research plan for the real fieldwork study, including questions, methods, participants, timeline, and deliverables."}
+{"content_hash": "5ec791dbca47fc1c605a69adc20c78f95efe8017", "query": "Clean up all the stale .direnv garbage collection roots from my Nix store and then reclaim the space."}
+{"content_hash": "928f741ec93ad1eaaf0146f441eaf3bbde5fc943", "query": "Please run the build for the web module and tell me if anything fails."}
+{"content_hash": "a244fa759748e5277a0ef1fd4fd692d1dc5a7409", "query": "Help me modernize this C# solution safely, checking global.json, csproj files, and tests before changing anything."}
+{"content_hash": "88028a73f17ca73b1355d9a339b5c75bb6dee652", "query": "Kick off an unattended campaign on the VPS to discover and propose new candidates, keeping AI out of the live path."}
+{"content_hash": "f786c1bfd5d6552315d6b118ef261bcdec9f147b", "query": "Write up the acceptance report for my Unity save-system changes, including validation evidence and remaining risks."}
+{"content_hash": "72390d9000396307df4922732ea1acd66f3794f3", "query": "Close issue 412 as migrated into issue 430, since it's now tracked there."}
+{"content_hash": "88047339140d694f656ce14a4884cc071beeb90e", "query": "How do I add a GIN index to a jsonb column and check if it speeds up my queries?"}
+{"content_hash": "71fe52191b8de4dda3ae9fb226b784bd6a68c097", "query": "Can you run a read-only health check and tell me the protocol version, server info, tool count, project details, and active tasks?"}
+{"content_hash": "2054fb84b37178a52362baab776613d76053badd", "query": "Can you check why the CI checks are failing on PR 55 in the acme/widgets repo and show me the failed step logs?"}
+{"content_hash": "9bc1028fccd60c70fc1f7f454783a5b57113212b", "query": "Log a $23.50 lunch charge from Sweetgreen on my Amex, posted today, under dining."}
+{"content_hash": "35fe1dae90e7f15ad7eb3e17cfb9e3e5b669c62b", "query": "Can you run a security scan on my cloud setup and check for any vulnerabilities?"}
+{"content_hash": "192da696dba04f38653b4a178025c21e60de4273", "query": "How do I verify Shopify webhook signatures and keep my API credentials out of git?"}
+{"content_hash": "06f88df4b95234d10d1fec925dded4ab4a0ab78a", "query": "I just finished debugging a tricky issue and want to capture what I learned for next time."}
+{"content_hash": "dc4a7ac7f75478f588fd86e937e34e80aa11630b", "query": "Draft the v0.4.0 release notes from commits since the last tag and update CHANGELOG.md."}
+{"content_hash": "e744999f25ac292b9cd4b73b9fa6e1d71deb5f21", "query": "How should I structure system prompts, tool definitions, and retrieved documents so they fit together without wasting context?"}
+{"content_hash": "c9251f693bd1a889d811eb9c643a4f304663788f", "query": "Build the inventory screen UI with keyboard and gamepad support, following our art style."}
+{"content_hash": "5de1b5c0559cf4ea6202d0a926360662e3be01a4", "query": "Can you triage this SIEM alert and tell me if the IP and hash are malicious?"}
+{"content_hash": "5847b285565a87a1d481195a542ed97bd17baebc", "query": "Build workstream 00-053-16 now, but show me the write plan first and wait for my approval."}
+{"content_hash": "ac953ed95c58c9e797d1ad3e1b05904ff928ed2f", "query": "Turn our brand foundation into a storyboard for a short reel, with scenes and shots laid out."}
+{"content_hash": "9a41343b5e2895d208c3cab542f7663ebbdc050f", "query": "Show me the crossings for my latest agent run and export the report as markdown."}
+{"content_hash": "c5292869c31372b0a5fcae6529bf0fb74ed31375", "query": "Screen this batch of news signals against our client profile and tell me which ones to drop as junk."}
+{"content_hash": "f64312ac9c364c4473e9abf830707cc2fa878ae0", "query": "Run the pending task with UUID abc123 and move it to in-progress once I approve the summary."}
+{"content_hash": "f54167565116f94fe8899a44b3436f237ffa304b", "query": "I need to pull the browsing history and downloads from a suspect's Chrome profile on a mounted forensic image."}
+{"content_hash": "f63da19ed2339f173c2027dd9de829641b1d7168", "query": "Run a full bug bounty hunt against my target site with stealth mode and deep analysis enabled."}
+{"content_hash": "ec28b84b927b70a348c4b763e8aeec24a054928f", "query": "Here's the architecture plan for our new payments module. Please implement it with full test coverage, following TDD."}
+{"content_hash": "42d29523458d23703e359c5d8e5ae0e224968b85", "query": "Reconcile our processing records with the vendor agreements and architecture diagrams, then flag every data flow mismatch."}
+{"content_hash": "419410983c7ffc290f3e6c07e62ff23d6c71cce1", "query": "Set up an isolated proxy agent to safely access an untrusted third-party API."}
+{"content_hash": "c4b5cef5901a9e857104a543710c1e2ea4707661", "query": "Set up capability and regression evals for the new auth feature before I start coding, then run them and report pass@3."}
+{"content_hash": "ae732efb79da0416aac2708fda0ba4ff24adcefe", "query": "Remind me at 5 to finish the proposal, and keep chasing me until I report it done."}
+{"content_hash": "c4f5e7ec3b37c4e0d5ca01e574801fd2cbbbc86a", "query": "Design a fingerprint-based driver authentication module for our ECU that meets ISO 26262 and AUTOSAR requirements."}
+{"content_hash": "f09325731b63fb1e6c5b3fa344dfa439bdb8f8a0", "query": "I need help building and deploying a backend service, including testing it and setting up monitoring after release."}
+{"content_hash": "b66387075c2406598a017f75c631826bda5245a8", "query": "Add a new concept page for 'gradient descent' to my vault and link it to related ideas."}
+{"content_hash": "bb4088ea88a3ff245ca5129275001eb1855e9d5b", "query": "Run the integration tests in Docker and show me the results in TAP format."}
+{"content_hash": "5109bed7e60f75c3351b3d63324299af713cc22f", "query": "Help me write a reliable deployment script with strict error handling and logging for our CI pipeline."}
+{"content_hash": "c12776755dd09deeebc9c6b1d1376b744ee223b7", "query": "My crawler keeps exceeding 150MB memory on large HTML files—can you profile it and make the parsing more memory-efficient?"}
+{"content_hash": "7badd45fbdbce08170305f4f0d01e8351d2ecd0c", "query": "How should I hydrate my React components in Astro so they don't ship unnecessary JavaScript?"}
+{"content_hash": "69b12d3795fe8272d910a7ef0f4926bf9cb7e25f", "query": "Show me all active conversations in mailbox 123 tagged billing, including their threads."}
+{"content_hash": "485dbfa92a0ab4d39fb82229b46191eafa4ce7cc", "query": "Backtest a pairs trading strategy on two correlated stocks, including transaction costs and Sharpe ratio."}
+{"content_hash": "6ac8c157edc4745ab1bb4336ad2a374d81e05385", "query": "How do I hunt for DCOM lateral movement using Sysmon process creation and network connection events?"}
+{"content_hash": "5274d8d48aea5d514dce6e329957c1c2d50accc1", "query": "I just uploaded a photo of a math problem I got wrong; can you analyze it and show me the result?"}
+{"content_hash": "76936177bde5f04b77b79a8c79535b210e933d5f", "query": "How do I set up a researcher, writer, and reviewer swarm that survives restarts and supports human review?"}
+{"content_hash": "2c8fe7b4361deab460383756926b5438eb79d6e0", "query": "How do I get started with the Marketing Cloud SDKs? Point me to the right docs."}
+{"content_hash": "c98290e3c12c0422daa2a344baa46930e8d086cf", "query": "Review my recent Claude Code sessions from the past week and tell me what keeps going wrong."}
+{"content_hash": "93086b4bafdbbb634a29eb8413ea7ef2b66b0ef0", "query": "Can you search Reddit for recent posts about mechanical keyboards and show me the top results?"}
+{"content_hash": "e8083dfe9c2e4121589200f715543ba37ec98916", "query": "Set up a private GKE cluster on GCP with Terraform, including a custom VPC, NAT, and node pool autoscaling."}
+{"content_hash": "c5479edfd3cb7de7c1337f8cb8aeea32551786aa", "query": "Our CI pipeline is slow and flaky, and I need help making it more reliable and faster."}
+{"content_hash": "c61fc1a91885a94e1df111a23a2760106aad1966", "query": "Add a new SQL injection lesson to the PHP training app and update the docs and tests."}
+{"content_hash": "46b27c7f8cb0fcb28d5c7cc10b23295788c0dcc0", "query": "Build a pipeline that reconstructs email threads and deduplicates quoted replies into clean JSON for my agent."}
+{"content_hash": "feb96db0babe0f96ffa636be1a7b0ba1c0eb1a47", "query": "How do I check whether any Security Context Constraint in my OpenShift cluster blocks privileged containers?"}
+{"content_hash": "7c62c677db39d9f1f39f75753166059e4d83ebc6", "query": "I need to design a compact robotic gripper for our assembly line; where do I start?"}
+{"content_hash": "6c1c8311628cd160599ff29a15589157b1478b08", "query": "Please update the Manchester NH chapter README with our new meeting schedule and run any available checks."}
+{"content_hash": "a520f77f5cdf245b0b47cd3020462d9651de9bfe", "query": "Add a security note to the Zaragoza chapter README about dependency scanning, then run the existing lint checks."}
+{"content_hash": "51623a63e7a3863661a4374f681cf61bd5fe29c1", "query": "Generate a README from my project notes file and make sure the maintenance script runs afterward."}
+{"content_hash": "c78440b3f7edf62bdb4f108c724a6f2bc6d022a5", "query": "Turn my consolidated prototype and research notes into a full production implementation spec, please."}
+{"content_hash": "93eee12df07a85a9512f3f016a1c8a6f68ca9fa0", "query": "Set up a local Playwright browser with human takeover and approval gates so my agent can run supervised web workflows."}
+{"content_hash": "c49c513a029c9a1344cd08bdadc4d0c89a06d87e", "query": "Can you check whether our detection team correlates event information across multiple sources as required?"}
+{"content_hash": "4d83e4a5546237fb837f3682bbb8192142525cde", "query": "Can you set up design system rules in Figma for our new component library and share the file link?"}
+{"content_hash": "035e87bcda8d94a09056110eaf1de3ec46e5d724", "query": "How do I set up Vault in HA mode with Raft and enable dynamic database credentials for my apps?"}
+{"content_hash": "564ed8796ef95b0e0e533d41c5fa15c80e348e0b", "query": "Our orders table gets updates and deletes daily on Snowflake; how should I configure incremental processing?"}
+{"content_hash": "ad5da8ad12a016c905c94aeed296b2d698cf2607", "query": "Extract all the text from document.pdf so I can copy it into my notes."}
+{"content_hash": "e07b2cb6428a689343490d7970be255366baefd6", "query": "Can you check my app for memory leaks and tell me if anything is using too much memory?"}
+{"content_hash": "e7344b0a6ea7a84fd5b496b694515696d73bf999", "query": "Look through our recent logs and notes, find any capability gaps, then search for and install anything useful."}
+{"content_hash": "1057ac84736cb93f05ca07ecf6ddc8ab8d492726", "query": "How do I convert my single-GPU PyTorch training loop to run on 8 GPUs with minimal code changes?"}
+{"content_hash": "c2ea5adf4bafb4b09c8d07d2b6e8339fdc479058", "query": "How do I check whether the telnet client is installed on this server and remove it if it is?"}
+{"content_hash": "7bf861783c1f4ef5a68f7bdbe3740c30fc743794", "query": "Generate OpenAPI 3.1 docs for my REST API from these code files, including examples and error codes."}
+{"content_hash": "847bc3f4aaf69012813bd3725be6db400d1f49a3", "query": "I hit a crash running Dynamo on EKS with a CUDA error—can you put together a GitHub bug report for the repo?"}
+{"content_hash": "f52e86f0fc8f4e4a8968422dade3ecbe44e4f2bf", "query": "Intercept and modify the checkout request to test if I can change the price parameter before forwarding it."}
+{"content_hash": "b44828163837ed005686e1bd654454e9fff3b584", "query": "How do I check which users can impersonate, bind, or escalate privileges in my Kubernetes cluster?"}
+{"content_hash": "004fe1031ddca93971dbde682ca672d779b36aa2", "query": "Create a new person in Capsule CRM: Jane Doe, Marketing Director at Globex, jane@globex.com, tagged as lead"}
+{"content_hash": "2ec170c2ced1fb9b447f132aa9232af9b9f46e64", "query": "Research the current Python ecosystem for async HTTP clients and write findings to our plan folder."}
+{"content_hash": "053401bd37e26fc5181507892d6042280aac212a", "query": "How do I verify my Azure Databricks workspace has an approved private endpoint connection?"}
+{"content_hash": "728189502b301ac562b38e395ecb105a8453d193", "query": "How do I set up a new project so I can write one component and compile it for React, Vue, and Svelte?"}
+{"content_hash": "906b0b89c4c3b4b2fc086e769db3f80722448eb9", "query": "How do I write a custom YAML rule to catch SQL injection in my Python code?"}
+{"content_hash": "f6be3f7b419c1a692c8e64b324f10c4f43b9fd93", "query": "How do I set up an OpenAI adapter and pass temperature and token limits when calling chat?"}
+{"content_hash": "4c356f1ccebc7bc0dec733a9174237c48a40bf4a", "query": "How do I check whether MFA is enabled for our WorkDocs users and fix it if not?"}
+{"content_hash": "c0a60b0727fa39f87a0788a2300a14dd46c572ae", "query": "Build me a bold, editorial-style landing page with distinctive fonts, a curated color palette, dark mode, and scroll animations."}
+{"content_hash": "4c771a96b6b80a114b10e25aa3362e9cd39f148e", "query": "I have a list of differentially expressed genes; can you run GO and KEGG enrichment and summarize the top pathways?"}
+{"content_hash": "0c82ce97d03c2df213edbdbb9bd8de6480dbdd4b", "query": "Commit my staged changes and push them, but run lint and typecheck first."}
+{"content_hash": "07fd30d9c142c35a2abb118b6a4f156866bc113a", "query": "Pull Patrick Mahomes' career passing stats and 2023 game log from Pro-Football-Reference as JSON."}
+{"content_hash": "001c3c49642c21f551ef15c6897851ace6a5edb6", "query": "I need to fail over our primary server to the backup site and verify the recovery instance works."}
+{"content_hash": "58a975ade2a2d7575d6e3c433420c45fe0580a70", "query": "How do I use the map clause with target enter data to keep arrays resident on the GPU across kernels?"}
+{"content_hash": "6f9f6dc931f2dda179c24c6aa4f24efb6c7948fe", "query": "Turn this Zoom transcript into meeting notes with decisions and action items."}
+{"content_hash": "5ab21e4d681c19241b2d05c0b2514c8b9210b4a6", "query": "Build me a Python agent loop that calls tools and handles errors, with logging and config."}
+{"content_hash": "1ec6c777c01d207ca1fb9b07451c61f9787366e6", "query": "Set up CODEOWNERS for my repo and fix my git config, then verify everything runs cleanly."}
+{"content_hash": "7ef8696ee9ebd49f1c4cc8209cbd833c59771d96", "query": "Our order fulfillment keeps getting delayed—can you map the whole process and find where we're losing time?"}
+{"content_hash": "f341416d7023e6e6d4f2e891fa88befb7b121b70", "query": "My Teams app package keeps failing to upload — can you check the manifest and icon requirements?"}
+{"content_hash": "c40cdf3bb30790fb5894393117c5269b78a20bdd", "query": "Set up Playwright cross-browser tests on BrowserStack with parallel sessions and Percy visual snapshots for our staging site."}
+{"content_hash": "1ebf27df574c0e90d072f1bfc244700023ac629f", "query": "Before I close out, write a short handoff note so the next session knows our objective and open questions."}
+{"content_hash": "dbbad3e6ab3e1fa44ba984ca5694803dea762e66", "query": "How do I make a smooth slow-motion speed ramp that syncs to the beat of my music?"}
+{"content_hash": "4cbf4cf9828e89324ecc72c99012aa80d339079e", "query": "My newsletter opening is boring and readers bail after one line. Help me rewrite the hook so it grabs them."}
+{"content_hash": "71f8c8d19efbd082d4a38b3cbf287983b4503654", "query": "Review my open pull requests one at a time and post approve or request-changes feedback."}
+{"content_hash": "6c94ab9c7b0cbf7e8bc54b697d383e24cdf85cee", "query": "My spec passes rune check and the module is all not-implemented stubs — build it until every test is green and lint is clean."}
+{"content_hash": "57e77ecb6352079fecac768164d33cce232adb52", "query": "Make a short product promo MV with background music, starring my dog Wangcai, keeping him consistent throughout."}
+{"content_hash": "d0c326a79cc2ff8de377a7a1ca948ca51ce965e6", "query": "I need to start offboarding an engineer next week and make sure their critical knowledge gets transferred before they leave."}
+{"content_hash": "5e4e0bff52c085931a0b3e9a289c9439a01f8263", "query": "Act as the system-architect role and analyze the requirements for our new brainstorming topic, then save the structured output."}
+{"content_hash": "71e4e9ac6e5156b72058ad774ee366c077805f8d", "query": "Can you pull together this month's lease-up review for South Fork? I want pace, concessions, and NOI ramp versus plan."}
+{"content_hash": "58520b7b97216cd43d87a08b81a60821f5fe9f62", "query": "Find me a hotel in Sanya for next weekend and show prices with booking links."}
+{"content_hash": "80be8a1066c9ab7401a4457f8c826f062ad470e2", "query": "I have an old research script full of open() and np.save calls; help me convert it into the SciTeX idiom."}
+{"content_hash": "cc6d863a0384ff02d5106dee969ccc982534461c", "query": "I need to write a spec for a new orders endpoint and get it passing rune check."}
+{"content_hash": "f346c577ea1e4b64016ea77f689edc57ff1777db", "query": "Make a video of the same dog from my last picture swimming in a pool"}
+{"content_hash": "fbe8dabec2906ebe4e0165d080b173612d246723", "query": "Generate four contrasting layout concept options for a SaaS dashboard landing page and save them as JSON."}
+{"content_hash": "f657463abd3e5a6249424ad3d71238ac5246e578", "query": "Can you turn my text prompt into a short video and give me the download link?"}
+{"content_hash": "d3468a5dbb8c0c2b51e2bde2c288991de5804b32", "query": "Build a responsive, accessible dashboard from these UX specs and wire it to our backend APIs."}
+{"content_hash": "edaad0a22a652fcc1161756560f9a19a884bbdb5", "query": "Turn this rough idea into a proper task: let users export their saved searches as CSV."}
+{"content_hash": "a04a9ba3c5772dd9c524e79fb2b0c3adb7885f1d", "query": "We just detected unauthorized access to our customer database—help me contain it and preserve evidence now."}
+{"content_hash": "60fc9f73909a359e5ae4bc2daabb205a509c4d2b", "query": "I'm building a whitelist transfer hook for Token-2022 and keep getting AccountNotFound errors. Can you scaffold a secure hook and wire up the client transfer?"}
+{"content_hash": "7751ee632f20c8d911bb4364cc1bdd463b0eb443", "query": "Build me a prioritized roadmap of improvements for our backend, with effort estimates and expected ROI for each."}
+{"content_hash": "2d61b150f29f6932b9cd6ecb4cef99f6f8fef9c6", "query": "Generate a dreamy sunset landscape image for me and save the result URL."}
+{"content_hash": "f135450db48bf8c4983b3ecf5cd100d0b2bd4b59", "query": "I have a rough idea for a dev-workstation tool. Interview me and turn it into a product spec with user stories."}
+{"content_hash": "7deed54cf18e123fbf6242d729df9af3e3c6536f", "query": "Can you modernize the whole utils/ folder and replace anything hand-rolled with standard library or existing dependencies?"}
+{"content_hash": "cc979f4c0c23414d14dbafdd3179170286bbaee5", "query": "How do I safely save user notes to localStorage and handle the case when storage quota is exceeded?"}
+{"content_hash": "dd73342952c276ac2f4c4352ce9ea054b3f46770", "query": "I'm moving to Melbourne next month for grad school and need videos on apartment hunting and professor emails."}
+{"content_hash": "57204be3a5e05a98a114fc712e872cfdb4d2341a", "query": "How do I set up recurring monthly USDC subscriptions on Solana when there's no native billing primitive?"}
+{"content_hash": "2f7224216c4be778b8394cb923471e1fc6059e3d", "query": "I need to turn our Sunday sermon recording into a YouTube upload with chapters and branding by Tuesday."}

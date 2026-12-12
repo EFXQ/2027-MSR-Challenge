@@ -1,0 +1,114 @@
+{
+  "rq1": {
+    "n": 400,
+    "H1": {
+      "count": 114,
+      "pct": 28.5,
+      "reasons": {
+        "invalid_front_matter": 66,
+        "name_missing": 73,
+        "name_invalid": 13,
+        "name_dir_mismatch": 39
+      }
+    },
+    "H2": {
+      "buckets": {
+        "missing": 69,
+        "1-500": 277,
+        "501-1024": 47,
+        "1025-1536": 6,
+        ">1536": 1
+      },
+      "pct": {
+        "missing": 17.25,
+        "1-500": 69.25,
+        "501-1024": 11.75,
+        "1025-1536": 1.5,
+        ">1536": 0.25
+      },
+      "nonmissing": 331,
+      "le500": 277,
+      "le1024": 324,
+      "le1536": 330,
+      "le500_pct": 83.69,
+      "le1024_pct": 97.89,
+      "le1536_pct": 99.7,
+      "dsh_le500_pct": 83.69,
+      "median_len": 251
+    },
+    "H3_spec": {
+      "n": 334,
+      "count": 133,
+      "pct": 39.82,
+      "top_keys": {
+        "version": 41,
+        "argument-hint": 31,
+        "user-invocable": 20,
+        "author": 19,
+        "tags": 17,
+        "triggers": 9,
+        "disable-model-invocation": 9,
+        "category": 8,
+        "risk": 8,
+        "source": 7,
+        "domain": 7,
+        "model": 6,
+        "preamble-tier": 6,
+        "effort": 4,
+        "origin": 4
+      }
+    },
+    "H3_dsh": {
+      "n": 334,
+      "count": 167,
+      "pct": 50.0,
+      "top_keys": {
+        "license": 43,
+        "version": 41,
+        "allowed-tools": 41,
+        "argument-hint": 31,
+        "author": 19,
+        "compatibility": 18,
+        "tags": 17,
+        "triggers": 9,
+        "category": 8,
+        "risk": 8,
+        "source": 7,
+        "domain": 7,
+        "model": 6,
+        "preamble-tier": 6,
+        "effort": 4
+      }
+    },
+    "z1": 314,
+    "z1_pct": 78.5,
+    "z2": 169,
+    "z2_pct": 42.25,
+    "z2_strict": 169,
+    "z2_strict_pct": 42.25,
+    "three_way": 169,
+    "three_way_pct": 42.25
+  },
+  "s12": {
+    "n": 400,
+    "S1_positive": 187,
+    "S1_pct": 46.75,
+    "S2_positive": 14,
+    "S2_pct": 3.5,
+    "both": 13,
+    "neither": 212
+  },
+  "three_way": {
+    "n_all": 400,
+    "n_three_way": 169,
+    "three_way_pct": 42.25,
+    "quadrants": {
+      "S1_only": 102,
+      "neither": 59,
+      "S1_and_S2": 7,
+      "S2_only": 1
+    },
+    "S1_pct": 64.5,
+    "S2_pct": 4.73
+  }
+}
